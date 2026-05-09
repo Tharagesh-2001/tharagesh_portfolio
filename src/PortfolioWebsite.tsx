@@ -176,19 +176,28 @@ export default function PortfolioWebsite() {
   ];
 
   const projects = [
-    {
-      title: "ML-Powered Voice Assistant Platform",
-      category: "Backend Architecture • Django • NLP",
-    },
-    {
-      title: "AWS Cloud Automation Infrastructure",
-      category: "AWS • DevOps • Automation",
-    },
-    {
-      title: "FIFA 20 Analytics & Clustering",
-      category: "Machine Learning • PCA • K-Means",
-    },
-  ];
+  {
+    title: "ML-Powered Voice Assistant Platform",
+    category: "Backend Architecture • Django • NLP",
+    description: "Architected a Django REST backend with NLP integrations enabling hands-free real-time voice communication. Achieved 90% adoption rate across 3 platforms with 5K+ daily users.",
+    metrics: [{ value: "90%", label: "Adoption Rate" }, { value: "5K+", label: "Daily Users" }, { value: "30%", label: "Faster Response" }],
+    link: "https://github.com/Tharagesh-2001",
+  },
+  {
+    title: "AWS Cloud Automation Infrastructure",
+    category: "AWS • DevOps • Terraform • Python",
+    description: "End-to-end cloud automation covering EC2 lifecycle, ECR image pipelines, CloudWatch dashboards and cost-optimization workflows. Cut vulnerabilities by 45% and ops costs by 30%.",
+    metrics: [{ value: "30%", label: "Cost Saved" }, { value: "45%", label: "Vulnerabilities Cut" }, { value: "35%", label: "Debug Time Saved" }],
+    link: "https://github.com/Tharagesh-2001",
+  },
+  {
+    title: "FIFA 20 Player Analytics & Clustering",
+    category: "Machine Learning • PCA • K-Means • Scikit-learn",
+    description: "EDA on 18,000+ player records with domain feature engineering (BMI, Skill Score). Applied PCA + K-Means (k=4) clustering selected via Silhouette Score for intelligent player segmentation.",
+    metrics: [{ value: "18K+", label: "Player Records" }, { value: "4", label: "Clusters Found" }, { value: "PCA", label: "Dimensionality Reduction" }],
+    link: "https://github.com/Tharagesh-2001",
+  },
+];
 
   const textPrimary = darkMode ? "text-white" : "text-slate-900";
   const textSecondary = darkMode ? "text-zinc-300" : "text-slate-600";
@@ -519,6 +528,9 @@ export default function PortfolioWebsite() {
             <a href="#about" className="smooth hover:text-white">
               About
             </a>
+            <a href="#experience" className="smooth hover:text-white">
+              Experience
+            </a>
             <a href="#projects" className="smooth hover:text-white">
               Projects
             </a>
@@ -632,7 +644,7 @@ export default function PortfolioWebsite() {
         </div>
       </section>
 
-      <section className="relative z-10 overflow-hidden px-4 sm:px-6 py-20 sm:py-28">
+      <section className="relative z-10 overflow-hidden px-4 sm:px-6 py-20 sm:py-2">
         <div className="mx-auto max-w-7xl">
           <div className="mb-20 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <div>
@@ -833,6 +845,278 @@ export default function PortfolioWebsite() {
         </div>
       </section>
 
+      <section id="experience" className="relative z-10 px-4 sm:px-6 py-20 sm:py-10 cinematic-reveal">
+        <div className="mx-auto max-w-7xl">
+
+          <div className="mb-20 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className={`mb-5 text-sm uppercase tracking-[0.35em] ${textSecondary}`}>
+                Work History
+              </p>
+              <h3 className="text-5xl font-semibold tracking-[-0.06em] md:text-7xl leading-[0.92]">
+                Career
+                <br />
+                timeline.
+              </h3>
+            </div>
+            <p className={`max-w-2xl text-lg leading-relaxed ${textSecondary}`}>
+              Two years of building production-grade backend systems, cloud infrastructure and ML pipelines for real companies.
+            </p>
+          </div>
+
+          <div className="relative">
+            {/* Vertical connecting line */}
+            <div className="absolute left-[3.5rem] top-0 bottom-0 w-px hidden lg:block bg-gradient-to-b from-transparent via-white/20 to-transparent" />
+
+            <div className="space-y-10">
+
+              {/* ── Datayaan Solutions ── */}
+              <div className="relative flex gap-8">
+
+                {/* Timeline node */}
+                <div className="hidden lg:flex flex-col items-center gap-3 pt-10">
+                  <div className={`pulse-glow relative z-10 flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-r ${currentTheme.primary} text-sm font-bold text-black shadow-[0_0_30px_rgba(255,255,255,0.1)]`}>
+                    DS
+                  </div>
+                  <div className="flex flex-col items-center gap-1.5">
+                    <div className={`h-1.5 w-1.5 rounded-full bg-gradient-to-r ${currentTheme.primary} opacity-60`} />
+                    <div className={`h-1.5 w-1.5 rounded-full bg-gradient-to-r ${currentTheme.primary} opacity-40`} />
+                    <div className={`h-1.5 w-1.5 rounded-full bg-gradient-to-r ${currentTheme.primary} opacity-20`} />
+                  </div>
+                </div>
+
+                {/* Card */}
+                <div className={`tech-card glass card-hover smooth shimmer group relative flex-1 overflow-hidden rounded-[42px] border ${glassBg} ${borderClass}`}>
+
+                  {/* Giant watermark */}
+                  <div className="pointer-events-none absolute right-[-2rem] top-1/2 -translate-y-1/2 select-none text-[8rem] font-semibold leading-none tracking-[-0.08em] text-white opacity-[0.028] lg:text-[13rem]">
+                    DATAYAAN
+                  </div>
+
+                  {/* Header strip */}
+                  <div className={`flex flex-wrap items-center justify-between gap-4 border-b px-8 py-5 ${borderClass}`}>
+                    <div className="flex items-center gap-4">
+                      <div className={`flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-r ${currentTheme.primary} text-xs font-bold text-black lg:hidden`}>DS</div>
+                      <div>
+                        <h4 className="text-xl font-semibold tracking-[-0.04em]">Datayaan Solutions Pvt Ltd.</h4>
+                        <p className={`text-xs uppercase tracking-[0.25em] mt-1 ${textSecondary}`}>Chennai, India</p>
+                      </div>
+                    </div>
+                    <div className={`flex items-center gap-3 rounded-full border px-5 py-2.5 text-xs uppercase tracking-[0.28em] ${glassBg} ${borderClass}`}>
+                      Backend Engineer &nbsp;·&nbsp; Jul 2023 – Nov 2025
+                    </div>
+                  </div>
+
+                  {/* Impact metrics strip */}
+                  <div className={`grid grid-cols-2 gap-px border-b sm:grid-cols-4 ${borderClass}`} style={{ background: 'rgba(255,255,255,0.04)' }}>
+                    {[
+                      { value: "50+", label: "REST APIs Built" },
+                      { value: "40%", label: "Security Boost" },
+                      { value: "30%", label: "Cost Reduced" },
+                      { value: "35%", label: "Debug Time Cut" },
+                    ].map((stat) => (
+                      <div key={stat.label} className={`flex flex-col items-center gap-1 px-6 py-5 ${glassBg}`}>
+                        <span className="text-3xl font-semibold tracking-[-0.06em]">{stat.value}</span>
+                        <span className={`text-center text-[10px] uppercase tracking-[0.22em] ${textSecondary}`}>{stat.label}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Bullet points */}
+                  <div className="grid gap-8 p-8 lg:grid-cols-2">
+                    <div className="space-y-4">
+                      {[
+                        "Developed 50+ production REST APIs with OAuth 2.0 and RBAC, increasing backend security by 40% and data accessibility by 50%.",
+                        "Pioneered ML-powered voice assistant backend enabling real-time voice communication with 90% adoption and 15% latency drop.",
+                        "Automated AWS EC2 spot instance lifecycle using Python, improving uptime by 30%.",
+                      ].map((point, i) => (
+                        <div key={i} className="flex items-start gap-3">
+                          <div className={`mt-[7px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-gradient-to-r ${currentTheme.primary}`} />
+                          <p className={`text-sm leading-relaxed ${textSecondary}`}>{point}</p>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="space-y-4">
+                      {[
+                        "Built automated AWS cost-optimization workflows, reducing operational expenses by 30% and vulnerabilities by 45%.",
+                        "Engineered Python + CloudWatch/CloudTrail monitoring tools, cutting debugging time by 35%.",
+                        "Transitioned InfluxDB to Python-based solutions, improving database performance by 20%.",
+                      ].map((point, i) => (
+                        <div key={i} className="flex items-start gap-3">
+                          <div className={`mt-[7px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-gradient-to-r ${currentTheme.primary}`} />
+                          <p className={`text-sm leading-relaxed ${textSecondary}`}>{point}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Mini marquee tech tags */}
+                  <div className={`overflow-hidden border-t ${borderClass}`}>
+                    <div className="marquee-track flex gap-4 py-4">
+                      {[...["Python","Django","Flask","AWS EC2","Lambda","Docker","PostgreSQL","OAuth 2.0","CloudWatch","Terraform","CI/CD","Route53"], ...["Python","Django","Flask","AWS EC2","Lambda","Docker","PostgreSQL","OAuth 2.0","CloudWatch","Terraform","CI/CD","Route53"]].map((tag, i) => (
+                        <div key={i} className={`flex-shrink-0 rounded-full border px-4 py-1.5 text-[10px] uppercase tracking-[0.24em] ${glassBg} ${borderClass}`}>{tag}</div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Beam */}
+                  <div className="absolute bottom-0 left-0 h-[2px] w-full overflow-hidden opacity-50">
+                    <div className={`beam-animation h-full w-[35%] bg-gradient-to-r ${currentTheme.primary}`} />
+                  </div>
+                </div>
+              </div>
+
+              {/* ── DataMites ── */}
+              <div className="relative flex gap-8">
+
+                {/* Timeline node */}
+                <div className="hidden lg:flex flex-col items-center pt-10">
+                  <div className={`pulse-glow relative z-10 flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-r ${currentTheme.primary} text-sm font-bold text-black shadow-[0_0_30px_rgba(255,255,255,0.1)]`}>
+                    DM
+                  </div>
+                </div>
+
+                {/* Card */}
+                <div className={`tech-card glass card-hover smooth shimmer group relative flex-1 overflow-hidden rounded-[42px] border ${glassBg} ${borderClass}`}>
+
+                  {/* Giant watermark */}
+                  <div className="pointer-events-none absolute right-[-2rem] top-1/2 -translate-y-1/2 select-none text-[8rem] font-semibold leading-none tracking-[-0.08em] text-white opacity-[0.028] lg:text-[13rem]">
+                    DATAMITES
+                  </div>
+
+                  {/* Header strip */}
+                  <div className={`flex flex-wrap items-center justify-between gap-4 border-b px-8 py-5 ${borderClass}`}>
+                    <div className="flex items-center gap-4">
+                      <div className={`flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-r ${currentTheme.primary} text-xs font-bold text-black lg:hidden`}>DM</div>
+                      <div>
+                        <h4 className="text-xl font-semibold tracking-[-0.04em]">DataMites®</h4>
+                        <p className={`text-xs uppercase tracking-[0.25em] mt-1 ${textSecondary}`}>Chennai, India</p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                      <div className={`rounded-full border px-5 py-2.5 text-xs uppercase tracking-[0.28em] ${glassBg} ${borderClass}`}>
+                        Data Science Intern &nbsp;·&nbsp; Nov 2025 – Present
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Impact metrics strip */}
+                  <div className={`grid grid-cols-2 gap-px border-b sm:grid-cols-4 ${borderClass}`} style={{ background: 'rgba(255,255,255,0.04)' }}>
+                    {[
+                      { value: "300+", label: "Learning Hours" },
+                      { value: "10", label: "Modules Covered" },
+                      { value: "4", label: "ML Projects Built" },
+                      { value: "7+", label: "Models Benchmarked" },
+                    ].map((stat) => (
+                      <div key={stat.label} className={`flex flex-col items-center gap-1 px-6 py-5 ${glassBg}`}>
+                        <span className="text-3xl font-semibold tracking-[-0.06em]">{stat.value}</span>
+                        <span className={`text-center text-[10px] uppercase tracking-[0.22em] ${textSecondary}`}>{stat.label}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Bullet points */}
+                  <div className="grid gap-8 p-8 lg:grid-cols-2">
+                    <div className="space-y-4">
+                      {[
+                        "Completed CDS program covering Python, Statistics, ML, SQL/MongoDB, Big Data and BI — 300+ hours across 10 modules.",
+                        "Applied supervised learning (Ridge, Random Forest, XGBoost, SVM) and unsupervised techniques (K-Means, PCA).",
+                      ].map((point, i) => (
+                        <div key={i} className="flex items-start gap-3">
+                          <div className={`mt-[7px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-gradient-to-r ${currentTheme.primary}`} />
+                          <p className={`text-sm leading-relaxed ${textSecondary}`}>{point}</p>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="space-y-4">
+                      {[
+                        "Executed 4 end-to-end ML projects: data wrangling, EDA, feature engineering, hyperparameter tuning and model evaluation.",
+                        "Performed cross-validation, RMSE/R² benchmarking and RandomizedSearchCV / GridSearchCV optimization.",
+                      ].map((point, i) => (
+                        <div key={i} className="flex items-start gap-3">
+                          <div className={`mt-[7px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-gradient-to-r ${currentTheme.primary}`} />
+                          <p className={`text-sm leading-relaxed ${textSecondary}`}>{point}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Mini marquee tech tags */}
+                  <div className={`overflow-hidden border-t ${borderClass}`}>
+                    <div className="marquee-track flex gap-4 py-4">
+                      {[...["Scikit-learn","XGBoost","Pandas","NumPy","Matplotlib","Seaborn","PCA","K-Means","Ridge Regression","Random Forest","NLTK","SQL"], ...["Scikit-learn","XGBoost","Pandas","NumPy","Matplotlib","Seaborn","PCA","K-Means","Ridge Regression","Random Forest","NLTK","SQL"]].map((tag, i) => (
+                        <div key={i} className={`flex-shrink-0 rounded-full border px-4 py-1.5 text-[10px] uppercase tracking-[0.24em] ${glassBg} ${borderClass}`}>{tag}</div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Beam */}
+                  <div className="absolute bottom-0 left-0 h-[2px] w-full overflow-hidden opacity-50">
+                    <div className={`beam-animation h-full w-[35%] bg-gradient-to-r ${currentTheme.primary}`} style={{ animationDelay: '3s' }} />
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative z-10 px-4 sm:px-6 py-10 cinematic-reveal">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-16 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className={`mb-5 text-sm uppercase tracking-[0.35em] ${textSecondary}`}>Education & Credentials</p>
+              <h3 className="text-5xl font-semibold tracking-[-0.06em] md:text-7xl leading-[0.92]">
+                Academic<br />foundation.
+              </h3>
+            </div>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            {/* Education */}
+            <div className={`tech-card glass card-hover smooth relative overflow-hidden rounded-[42px] border p-10 ${glassBg} ${borderClass}`}>
+              <div className="absolute bottom-0 left-0 h-[2px] w-full overflow-hidden opacity-40">
+                <div className={`beam-animation h-full w-[40%] bg-gradient-to-r ${currentTheme.primary}`} />
+              </div>
+              <div className={`mb-6 inline-flex rounded-full border px-4 py-2 text-[10px] uppercase tracking-[0.28em] ${glassBg} ${borderClass}`}>
+                Education
+              </div>
+              <h4 className="text-2xl font-semibold tracking-[-0.04em]">Sathyabama University</h4>
+              <p className={`mt-2 text-sm ${textSecondary}`}>B.E. Computer Science • GPA: 8.84</p>
+              <p className={`mt-1 text-xs uppercase tracking-[0.2em] ${textSecondary}`}>Chennai, India • 2023</p>
+            </div>
+
+            {/* Certifications */}
+            <div className={`tech-card glass card-hover smooth relative overflow-hidden rounded-[42px] border p-10 ${glassBg} ${borderClass}`}>
+              <div className="absolute bottom-0 left-0 h-[2px] w-full overflow-hidden opacity-40">
+                <div className={`beam-animation h-full w-[40%] bg-gradient-to-r ${currentTheme.primary}`} style={{ animationDelay: '2s' }} />
+              </div>
+              <div className={`mb-6 inline-flex rounded-full border px-4 py-2 text-[10px] uppercase tracking-[0.28em] ${glassBg} ${borderClass}`}>
+                Certifications
+              </div>
+              <div className="space-y-4">
+                {[
+                  { title: "Python Certification", issuer: "IIT Madras" },
+                  { title: "Data Science Certification", issuer: "Sathyabama University" },
+                  { title: "Machine Learning Specialization", issuer: "Udemy" },
+                  { title: "Certified Data Scientist (CDS)", issuer: "DataMites® — In Progress" },
+                ].map((cert) => (
+                  <div key={cert.title} className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-semibold">{cert.title}</p>
+                      <p className={`text-xs uppercase tracking-[0.2em] ${textSecondary}`}>{cert.issuer}</p>
+                    </div>
+                    <div className={`h-2 w-2 rounded-full bg-gradient-to-r ${currentTheme.primary}`} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="relative z-10 overflow-hidden px-6 py-20 cinematic-reveal">
         <div className={`glass mx-auto grid max-w-7xl gap-8 rounded-[50px] border p-10 md:grid-cols-4 ${glassBg} ${borderClass}`}>
           <div>
@@ -840,7 +1124,7 @@ export default function PortfolioWebsite() {
               Experience
             </p>
             <h4 className="mt-5 text-5xl font-semibold tracking-[-0.06em]">
-              1+
+              2+
             </h4>
             <p className={`mt-3 ${textSecondary}`}>
               Years Engineering Experience
@@ -885,7 +1169,7 @@ export default function PortfolioWebsite() {
         </div>
       </section>
 
-      <section id="projects" className="relative z-10 px-4 sm:px-6 py-20 sm:py-28 cinematic-reveal">
+      <section id="projects" className="relative z-10 px-4 sm:px-6 py-5 sm:py-15 cinematic-reveal">
         <div className="mx-auto max-w-7xl">
           <div className="mb-16">
             <p className={`mb-5 text-sm uppercase tracking-[0.35em] ${textSecondary}`}>
@@ -901,15 +1185,46 @@ export default function PortfolioWebsite() {
             {projects.map((project, index) => (
               <div
                 key={index}
-                className={`glass card-hover smooth relative overflow-hidden rounded-[40px] border p-10 ${glassBg} ${borderClass}`}
+                className={`tech-card glass card-hover smooth shimmer relative overflow-hidden rounded-[42px] border ${glassBg} ${borderClass}`}
               >
-                <p className={`mb-4 text-sm uppercase tracking-[0.25em] ${textSecondary}`}>
-                  {project.category}
-                </p>
+                {/* Beam */}
+                <div className="absolute bottom-0 left-0 h-[2px] w-full overflow-hidden opacity-40">
+                  <div className={`beam-animation h-full w-[40%] bg-gradient-to-r ${currentTheme.primary}`} style={{ animationDelay: `${index * 2}s` }} />
+                </div>
 
-                <h4 className="text-4xl font-semibold tracking-[-0.04em]">
-                  {project.title}
-                </h4>
+                <div className="p-10">
+                  <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
+                    <div>
+                      <p className={`mb-3 text-sm uppercase tracking-[0.25em] ${textSecondary}`}>
+                        {project.category}
+                      </p>
+                      <h4 className="text-4xl font-semibold tracking-[-0.04em]">
+                        {project.title}
+                      </h4>
+                    </div>
+                    <a>
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`flex-shrink-0 rounded-full border px-6 py-3 text-xs uppercase tracking-[0.28em] smooth hover:bg-white hover:text-black ${glassBg} ${borderClass}`}
+                      View →
+                    </a>
+                  </div>
+
+                  <p className={`mb-8 max-w-3xl text-base leading-relaxed ${textSecondary}`}>
+                    {project.description}
+                  </p>
+
+                  {/* Metrics row */}
+                  <div className="flex flex-wrap gap-4">
+                    {project.metrics.map((m) => (
+                      <div key={m.label} className={`rounded-2xl border px-6 py-3 ${glassBg} ${borderClass}`}>
+                        <div className="text-2xl font-semibold tracking-[-0.05em]">{m.value}</div>
+                        <div className={`text-[10px] uppercase tracking-[0.22em] ${textSecondary}`}>{m.label}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </div>
             ))}
           </div>
