@@ -1003,7 +1003,7 @@ Keep answers friendly, sharp, and under 4 sentences.`;
             <a href="https://github.com/Tharagesh-2001" target="_blank" rel="noopener noreferrer" className={`smooth rounded-full border px-8 py-4 text-center ${glassBg} ${borderClass}`}>GitHub</a>
             <a href="https://www.linkedin.com/in/tharagesh-c-51a8aa1b0/" target="_blank" rel="noopener noreferrer" className={`smooth rounded-full border px-8 py-4 text-center ${glassBg} ${borderClass}`}>LinkedIn</a>
             <a
-              href="/Tharagesh_Resume_Updated.pdf"
+              href="/THARAGESH_C_GEN_AI_RESUME.pdf"
               download="Tharagesh_C_Resume.pdf"
               className={`smooth rounded-full border px-8 py-4 flex items-center justify-center gap-2 ${glassBg} ${borderClass}`}
             >
