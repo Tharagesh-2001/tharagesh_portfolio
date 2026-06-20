@@ -780,7 +780,7 @@ Keep answers friendly, sharp, and under 4 sentences.`;
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                      <div className={`rounded-full border px-5 py-2.5 text-xs uppercase tracking-[0.28em] ${glassBg} ${borderClass}`}>Data Science Intern · Nov 2025 – Present</div>
+                      <div className={`rounded-full border px-5 py-2.5 text-xs uppercase tracking-[0.28em] ${glassBg} ${borderClass}`}>Data Science Consultant · Nov 2025 – May 2026</div>
                     </div>
                   </div>
                   <div className={`grid grid-cols-2 gap-px border-b sm:grid-cols-4 ${borderClass}`} style={{ background: "rgba(255,255,255,0.04)" }}>
